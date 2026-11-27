@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazmul Hassan Akash – Statistical Analyst & Data Science Researcher</title>
+<meta name="description" content="Portfolio of Nazmul Hassan Akash, a statistics and data science student at the University of Rajshahi working on statistical modeling, machine learning and public health analytics.">
+<meta property="og:title" content="Nazmul Hassan Akash – Statistical Analyst & Data Science Researcher">
+<meta property="og:description" content="Statistical modeling, machine learning and public health analytics.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><nav>
+  <a class="brand" href="#top">Nazmul Hassan Akash</a>
+  <div class="l"><a class="h" href="#about">About</a><a class="h" href="#expertise">Expertise</a><a class="h" href="#projects">Projects</a><a class="h" href="#research">Research</a><a class="h" href="#contact">Contact</a>
+  <button class="tbtn" id="theme" type="button">Dark mode</button></div>
+</nav></div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <div>
+    <div class="photo"><span>NHA</span><img src="assets/images/photo.jpg" alt="Nazmul Hassan Akash" onerror="this.remove()"></div>
+    <h1>Nazmul Hassan Akash</h1>
+    <p class="role">Statistical Analyst | Data Science Researcher</p>
+    <p class="sub">Statistics and Data Science, University of Rajshahi. Bangladesh, expected graduation 2027.</p>
+    <p class="tag">Transforming data into statistical insights and research-driven decisions.</p>
+    <div class="chips"><span>Statistical modeling</span><span>Machine learning</span><span>Public health analytics</span><span>Quantitative research</span></div>
+    <div class="btns"><a class="btn p" href="#projects">View research projects</a><a class="btn" href="#" aria-disabled="true">CV (coming soon)</a></div>
+  </div>
+  <div class="plot">
+    <svg id="chart" viewBox="0 0 520 340" role="img" aria-label="Interactive scatter plot with a fitted regression line"></svg>
+    <div class="stats"><span>Fit: <b id="eq"></b></span><span>R² = <b id="r2"></b></span><span>n = <b id="n"></b></span></div>
+    <div class="stats">Drag a point or click to add one. Dashed lines are residuals.</div>
+  </div>
+</div>
+
+<section id="about"><div class="two">
+  <div><h2>About</h2>
+    <p>I am an undergraduate student in the Department of Statistics and Data Science at the University of Rajshahi, Bangladesh, specializing in statistical analysis, quantitative research, and data science. My research interests include statistical modeling, machine learning, public health analytics, demographic research, and survey data analysis.</p>
+    <p>I work with Python, R, SPSS, SmartPLS, and Microsoft Excel to analyze real-world datasets, develop statistical models, and generate evidence-based insights. My projects have involved regression analysis, survival analysis, mediation and moderation analysis, and machine learning applications.</p>
+    <p>I am seeking opportunities in data analytics, research collaboration, and applied statistical research.</p>
+  </div>
+  <div><h2>Education</h2>
+    <table>
+      <tr><th>Undergraduate</th><td>University of Rajshahi, Department of Statistics and Data Science</td><td class="y">Expected 2027</td></tr>
+      <tr><th>Higher Secondary</th><td>Barishal City College</td><td class="y">2022</td></tr>
+      <tr><th>Secondary School</th><td>Langutia Muslim Higher Secondary School and College</td><td class="y">2020</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section id="expertise"><h2>Technical expertise</h2>
+  <table>
+    <tr><th>Statistical analysis</th><td>Regression, hypothesis testing, correlation, descriptive and inferential statistics</td></tr>
+    <tr><th>Advanced methods</th><td>Survival analysis, Cox regression, mediation and moderation</td></tr>
+    <tr><th>Research methods</th><td>Quantitative research, survey design, reliability and validity analysis</td></tr>
+    <tr><th>Machine learning</th><td>Classification, CatBoost, model evaluation, SHAP</td></tr>
+    <tr><th>Programming</th><td>Python, R</td></tr>
+    <tr><th>Statistical software</th><td>SPSS, SmartPLS</td></tr>
+    <tr><th>Productivity</th><td>Microsoft Excel, Jupyter Notebook</td></tr>
+  </table>
+</section>
+
+<section id="projects"><h2>Featured research projects</h2>
+  <p class="note">All results below are preliminary working results. They will be updated as each analysis is finalized.</p>
+
+  <article class="case">
+    <div><p class="kind">Primary research</p><p class="big">0.902<small>Cronbach’s alpha</small></p><span class="badge">Preliminary</span></div>
+    <div><h3>Impact of AI Use on Academic Performance Among Rajshahi University Students</h3>
+      <p>Investigating the relationship between AI adoption, self-efficacy, cognitive benefits, and academic performance among university students.</p>
+      <div class="metrics"><p class="big">403<small>student respondents</small></p><p class="big">0.609<small>R² in initial regression</small></p></div>
+      <dl><dt>Methods</dt><dd>Reliability analysis, regression, mediation and moderation</dd><dt>Tools</dt><dd>SPSS, SmartPLS, Python</dd></dl></div>
+  </article>
+
+  <article class="case">
+    <div><p class="kind">Demographic research</p><p class="big">1.27<small>Hazard ratio, rural residence (95% CI 1.05–1.54)</small></p><span class="badge">Preliminary</span></div>
+    <div><h3>Teenage Childbearing and Associated Factors in Bangladesh</h3>
+      <p>A demographic and public health investigation of the timing of first childbirth and its socioeconomic determinants.</p>
+      <dl><dt>Data</dt><dd>Bangladesh Demographic and Health Survey, about 17,900 women</dd><dt>Methods</dt><dd>Survival analysis, Cox proportional hazards regression, cluster-robust standard errors</dd></dl></div>
+  </article>
+
+  <article class="case">
+    <div><p class="kind">Machine learning</p><p class="big">53.01%<small>F1-score (accuracy 51.56%)</small></p><span class="badge">Preliminary</span></div>
+    <div><h3>Machine Learning-Based Analysis of Antenatal Care Utilization in Bangladesh</h3>
+      <p>Applying machine learning to identify important socioeconomic and demographic factors associated with antenatal care utilization.</p>
+      <dl><dt>Data</dt><dd>Bangladesh Demographic and Health Survey</dd><dt>Methods</dt><dd>CatBoost classification, class imbalance handling, model evaluation, SHAP interpretation</dd></dl></div>
+  </article>
+</section>
+
+<section id="research"><div class="two">
+  <div><h2>Research interests</h2>
+    <ul class="plain"><li>Statistical modeling and inference</li><li>Applied machine learning</li><li>Public health statistics</li><li>Demographic analysis</li><li>Survival analysis</li><li>Artificial intelligence in education</li><li>Survey data analysis</li></ul></div>
+  <div><h2>Publications and experience</h2>
+    <p>Publications: none yet. Research in progress is listed under Featured research projects.</p>
+    <p class="note">Research assistant experience will be added here.</p></div>
+</div></section>
+
+<section id="contact"><h2>Contact</h2>
+  <div class="contact">
+    <a href="mailto:nh.akash.sata@gmail.com">nh.akash.sata@gmail.com</a>
+    <a href="https://www.linkedin.com/in/nazmul-hassan-akash-241b1b409/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://orcid.org/0009-0008-5086-8955" target="_blank" rel="noopener">ORCID</a>
+  </div>
+  <p class="note">Based in Bangladesh. Open to research collaboration and data analytics roles.</p>
+</section>
+</main>
+<footer><div class="wrap">© <span id="yr">2026</span> Nazmul Hassan Akash</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
